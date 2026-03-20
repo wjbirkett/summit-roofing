@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Summit Roofing — Fort Myers Roofing Contractor | Roof Repair & Replacement</title>
+  <meta name="description" content="Trusted roofing contractor in Fort Myers, FL. Storm damage repair, roof replacement, inspections & insurance claim help. Licensed & insured. Free inspections." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --slate: #1B2A3D;
+      --slate-mid: #243548;
+      --slate-light: #2E4156;
+      --rust: #C45A3C;
+      --rust-dark: #A8472D;
+      --rust-light: #D4714F;
+      --sand: #F5EDE0;
+      --sand-dark: #E8DDD0;
+      --white: #FFFFFF;
+      --off: #F8F6F3;
+      --ink: #1A1A1A;
+      --mute: #6B7280;
+      --rule: #D6CFC5;
+      --heading: 'Oswald', sans-serif;
+      --body: 'Inter', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--body); color: var(--ink); background: var(--white); overflow-x: hidden; }
+
+    /* ── DEMO BANNER ── */
+    .demo-banner {
+      background: var(--rust);
+      color: var(--white);
+      text-align: center;
+      padding: 0.55rem 1rem;
+      font-size: 0.75rem; font-weight: 500;
+    }
+    .demo-banner a { color: var(--white); font-weight: 700; }
+
+    /* ── TOP BAR ── */
+    .topbar {
+      background: var(--slate);
+      padding: 0.5rem 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 0.5rem;
+    }
+    .topbar__left { font-size: 0.75rem; color: rgba(255,255,255,0.65); }
+    .topbar__right { display: flex; gap: 1.5rem; }
+    .topbar__right a {
+      font-size: 0.75rem; color: rgba(255,255,255,0.85);
+      text-decoration: none; font-weight: 500;
+    }
+    .topbar__right a:hover { color: var(--white); }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--rule);
+      padding: 0 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 12px rgba(27,42,61,0.08);
+    }
+    .nav__logo {
+      display: flex; align-items: center; gap: 0.6rem;
+      text-decoration: none; padding: 0.9rem 0;
+    }
+    .nav__logo-icon {
+      width: 40px; height: 40px;
+      background: var(--slate);
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; color: var(--rust); line-height: 1;
+    }
+    .nav__logo-text {
+      font-family: var(--heading); font-weight: 700; font-size: 1.25rem;
+      color: var(--slate); line-height: 1; text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .nav__logo-sub { font-size: 0.62rem; color: var(--mute); font-weight: 400; letter-spacing: 0.03em; }
+    .nav__links { display: flex; gap: 0; list-style: none; }
+    .nav__links a {
+      display: block; padding: 1.25rem 1rem;
+      font-size: 0.82rem; font-weight: 500;
+      color: var(--mute); text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .nav__links a:hover { color: var(--slate); border-bottom-color: var(--rust); }
+    .nav__cta {
+      background: var(--rust) !important;
+      color: var(--white) !important;
+      padding: 0.65rem 1.25rem !important;
+      border-radius: 4px;
+      border-bottom: none !important;
+      margin-left: 1rem;
+      font-weight: 600 !important;
+      font-family: var(--heading) !important;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 0.8rem !important;
+    }
+    .nav__cta:hover { background: var(--rust-dark) !important; border-bottom: none !important; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #111E2E 0%, var(--slate) 40%, var(--slate-mid) 70%, var(--slate-light) 100%);
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Cpath d='M20 0L40 20L20 40L0 20z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero__inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 5rem 2rem;
+      display: grid; grid-template-columns: 1fr 400px;
+      gap: 4rem; align-items: center;
+      position: relative;
+    }
+    .hero__badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(196,90,60,0.2);
+      border: 1px solid rgba(196,90,60,0.4);
+      border-radius: 100px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--rust-light);
+      margin-bottom: 1.25rem;
+    }
+    .hero__title {
+      font-family: var(--heading);
+      font-size: clamp(2.8rem, 5.5vw, 4.8rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.25rem;
+      text-transform: uppercase;
+    }
+    .hero__title span { color: var(--rust); }
+    .hero__sub {
+      font-size: 1rem; color: rgba(255,255,255,0.75);
+      line-height: 1.7; font-weight: 300;
+      margin-bottom: 2rem; max-width: 480px;
+    }
+    .hero__actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.85rem 1.75rem;
+      font-family: var(--body); font-size: 0.85rem; font-weight: 600;
+      text-decoration: none; border-radius: 4px;
+      transition: all 0.2s; cursor: pointer; border: none;
+    }
+    .btn--rust { background: var(--rust); color: var(--white); }
+    .btn--rust:hover { background: var(--rust-dark); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(196,90,60,0.4); }
+    .btn--white { background: var(--white); color: var(--slate); }
+    .btn--white:hover { background: var(--sand); }
+    .btn--outline-white { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.5); }
+    .btn--outline-white:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+    .btn--outline { background: transparent; color: var(--slate); border: 2px solid var(--slate); }
+    .btn--outline:hover { background: var(--slate); color: var(--white); }
+    .btn--full { width: 100%; justify-content: center; }
+    .hero__trust {
+      display: flex; gap: 2rem; margin-top: 2.25rem; flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 0.5rem;
+      font-size: 0.78rem; color: rgba(255,255,255,0.65); font-weight: 500;
+    }
+    .trust-item::before { content: '✓'; color: var(--rust); font-weight: 700; }
+
+    /* HERO CARD */
+    .hero__card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 2rem;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.3);
+    }
+    .hero__card-title {
+      font-family: var(--heading);
+      font-size: 1.3rem; font-weight: 700;
+      color: var(--slate); margin-bottom: 0.25rem;
+      text-transform: uppercase;
+    }
+    .hero__card-sub { font-size: 0.8rem; color: var(--mute); margin-bottom: 1.5rem; }
+    .card-form { display: flex; flex-direction: column; gap: 0.75rem; }
+    .card-form input, .card-form select, .contact-form input, .contact-form select, .contact-form textarea {
+      padding: 0.7rem 1rem;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      font-family: var(--body); font-size: 0.88rem;
+      outline: none; transition: border-color 0.2s;
+      -webkit-appearance: none; background: var(--white);
+    }
+    .card-form input:focus, .card-form select:focus,
+    .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-color: var(--slate); }
+    .card-form button, .contact-form button {
+      background: var(--rust); color: var(--white);
+      border: none; padding: 0.9rem; border-radius: 4px;
+      font-family: var(--heading); font-size: 0.95rem; font-weight: 600;
+      cursor: pointer; transition: background 0.2s;
+      letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .card-form button:hover, .contact-form button:hover { background: var(--rust-dark); }
+    .card-guarantee {
+      text-align: center; font-size: 0.72rem;
+      color: var(--mute); margin-top: 0.75rem;
+    }
+
+    /* ── SERVICES ── */
+    .services { padding: 5rem 2rem; background: var(--off); }
+    .section-header { text-align: center; margin-bottom: 3rem; }
+    .section-label {
+      font-family: var(--heading);
+      font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--rust); display: block; margin-bottom: 0.5rem;
+    }
+    .section-title {
+      font-family: var(--heading);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700; text-transform: uppercase;
+      color: var(--slate); line-height: 1;
+    }
+    .services__grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: 6px; padding: 2rem;
+      transition: all 0.2s;
+      position: relative; overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 3px; background: var(--rust);
+      transform: scaleX(0); transition: transform 0.3s;
+    }
+    .service-card:hover { border-color: var(--slate); box-shadow: 0 8px 30px rgba(27,42,61,0.1); transform: translateY(-2px); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-card__icon { font-size: 2rem; margin-bottom: 1rem; }
+    .service-card__title {
+      font-family: var(--heading);
+      font-size: 1.25rem; font-weight: 700;
+      color: var(--slate); margin-bottom: 0.5rem;
+      text-transform: uppercase; letter-spacing: 0.02em;
+    }
+    .service-card__desc { font-size: 0.85rem; color: var(--mute); line-height: 1.65; }
+
+    /* ── EMERGENCY BANNER ── */
+    .emergency {
+      background: var(--rust);
+      padding: 2.5rem 2rem;
+      text-align: center;
+    }
+    .emergency__inner { max-width: 700px; margin: 0 auto; }
+    .emergency__title {
+      font-family: var(--heading);
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 700; text-transform: uppercase;
+      color: var(--white); margin-bottom: 0.5rem;
+    }
+    .emergency__sub { font-size: 0.9rem; color: rgba(255,255,255,0.85); margin-bottom: 1.25rem; }
+    .emergency__number {
+      font-family: var(--heading);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700; color: var(--white);
+      letter-spacing: 0.02em; display: block;
+      text-decoration: none; margin-bottom: 0.75rem;
+    }
+
+    /* ── WHY US ── */
+    .why { padding: 5rem 2rem; background: var(--white); }
+    .why__grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 5rem; align-items: center;
+    }
+    .why__img {
+      background: var(--sand);
+      border-radius: 6px; aspect-ratio: 4/3;
+      overflow: hidden; position: relative;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .why__img-placeholder {
+      font-size: 0.85rem; color: var(--mute); text-align: center;
+      padding: 2rem;
+    }
+    .why__img-placeholder span { font-size: 3rem; display: block; margin-bottom: 0.75rem; opacity: 0.5; }
+    .why__stats {
+      position: absolute; bottom: 1.5rem; left: 1.5rem;
+      display: flex; gap: 0.75rem;
+    }
+    .why__stat {
+      background: var(--white);
+      border-radius: 6px; padding: 0.75rem 1rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+    .why__stat-num {
+      font-family: var(--heading);
+      font-size: 1.5rem; font-weight: 700;
+      color: var(--slate); line-height: 1;
+    }
+    .why__stat-label { font-size: 0.62rem; color: var(--mute); margin-top: 0.15rem; }
+    .why__content h2 {
+      font-family: var(--heading);
+      font-size: 2.4rem; font-weight: 700;
+      text-transform: uppercase; color: var(--slate);
+      line-height: 1.05; margin-bottom: 1rem;
+    }
+    .why__content h2 span { color: var(--rust); }
+    .why__content p {
+      font-size: 0.9rem; color: var(--mute); line-height: 1.7; margin-bottom: 1.5rem;
+    }
+    .why__checks { list-style: none; margin-bottom: 1.5rem; }
+    .why__checks li {
+      font-size: 0.88rem; color: var(--ink); line-height: 1.5;
+      padding: 0.4rem 0; padding-left: 1.5rem;
+      position: relative;
+    }
+    .why__checks li::before {
+      content: '✓';
+      position: absolute; left: 0;
+      color: var(--rust); font-weight: 700;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { padding: 5rem 2rem; background: var(--sand); }
+    .testimonials__grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .testimonial {
+      background: var(--white); border-radius: 6px;
+      padding: 1.75rem; border: 1px solid var(--sand-dark);
+    }
+    .testimonial__stars { color: var(--rust); font-size: 0.9rem; margin-bottom: 0.75rem; letter-spacing: 0.05em; }
+    .testimonial__text { font-size: 0.88rem; color: var(--mute); line-height: 1.7; font-style: italic; margin-bottom: 1rem; }
+    .testimonial__author { font-size: 0.8rem; font-weight: 600; color: var(--ink); }
+    .testimonial__location { font-size: 0.72rem; color: var(--mute); }
+
+    /* ── CONTACT ── */
+    .contact { padding: 5rem 2rem; background: var(--white); }
+    .contact__grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+    }
+    .contact__info h3 {
+      font-family: var(--heading); font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--rust); margin-bottom: 0.5rem; margin-top: 1.75rem;
+    }
+    .contact__info h3:first-child { margin-top: 0; }
+    .contact__info p { font-size: 0.88rem; color: var(--mute); line-height: 1.7; }
+    .contact__info a { color: var(--slate); text-decoration: none; font-weight: 500; }
+    .contact__info a:hover { color: var(--rust); }
+    .contact__phone {
+      font-family: var(--heading); font-size: 1.75rem; font-weight: 700;
+      color: var(--slate); text-decoration: none; display: block;
+      margin-bottom: 0.25rem;
+    }
+    .contact__phone:hover { color: var(--rust); }
+    .contact-form { display: flex; flex-direction: column; gap: 0.75rem; }
+    .contact-form textarea { resize: vertical; min-height: 120px; }
+    .form-success {
+      display: none; background: var(--sand); padding: 0.75rem;
+      border-radius: 4px; text-align: center; font-size: 0.82rem;
+      color: var(--slate); font-weight: 600;
+    }
+
+    /* ── FOOTER ── */
+    footer { background: var(--slate); padding: 2.5rem 2rem; }
+    .footer__inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer__logo {
+      font-family: var(--heading);
+      font-size: 1.15rem; font-weight: 700;
+      color: var(--white); text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .footer__links { display: flex; gap: 1.5rem; list-style: none; }
+    .footer__links a { font-size: 0.78rem; color: rgba(255,255,255,0.5); text-decoration: none; }
+    .footer__links a:hover { color: var(--white); }
+    .footer__copy {
+      font-size: 0.72rem; color: rgba(255,255,255,0.3);
+      width: 100%; text-align: center;
+      margin-top: 1rem; padding-top: 1rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer__copy a { color: rgba(255,255,255,0.4); text-decoration: none; }
+    .footer__copy a:hover { color: rgba(255,255,255,0.7); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .topbar { display: none; }
+      .nav__links { display: none; }
+      .hero__inner { grid-template-columns: 1fr; gap: 2.5rem; padding: 3.5rem 1.5rem; }
+      .hero__card { margin-top: 0; }
+      .services__grid, .testimonials__grid { grid-template-columns: 1fr; }
+      .why__grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .contact__grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero__title { font-size: clamp(2.2rem, 8vw, 3.5rem); }
+      .hero__trust { gap: 1rem; }
+      .why__stats { left: 1rem; bottom: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- DEMO BANNER -->
+  <div class="demo-banner">
+    ✦ Demo site built by <a href="https://websitesbywillie.com" target="_blank">Websites by Willie</a> — want one like this? <a href="https://websitesbywillie.com/#contact" target="_blank">Let's talk →</a>
+  </div>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span class="topbar__left">📍 Serving Fort Myers, Cape Coral, Naples & all of Southwest Florida</span>
+    <div class="topbar__right">
+      <a href="tel:2395550247">📞 (239) 555-0247</a>
+      <a href="#contact">Free Inspection</a>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav__logo">
+      <div class="nav__logo-icon">▲</div>
+      <div>
+        <div class="nav__logo-text">Summit Roofing</div>
+        <div class="nav__logo-sub">Fort Myers, FL · Licensed & Insured</div>
+      </div>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav__cta">Get Free Estimate</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div>
+        <div class="hero__badge">⚡ Storm Damage Experts · Fast Response</div>
+        <h1 class="hero__title">Southwest<br>Florida's Most<br><span>Trusted Roofers</span></h1>
+        <p class="hero__sub">From hurricane damage to full reroofs, Summit Roofing has protected Southwest Florida homes and businesses for over 20 years. Licensed, insured, and ready to work.</p>
+        <div class="hero__actions">
+          <a href="tel:2395550247" class="btn btn--rust">📞 Call (239) 555-0247</a>
+          <a href="#contact" class="btn btn--outline-white">Free Roof Inspection</a>
+        </div>
+        <div class="hero__trust">
+          <span class="trust-item">Licensed & Insured</span>
+          <span class="trust-item">5-Star Rated</span>
+          <span class="trust-item">Storm Damage Experts</span>
+          <span class="trust-item">Free Inspections</span>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="hero__card-title">Request Free Inspection</div>
+        <div class="hero__card-sub">We'll contact you within 1 business hour</div>
+        <form class="card-form" onsubmit="handleForm(event, 'hero-success')">
+          <input type="text" placeholder="Your Name" required />
+          <input type="tel" placeholder="Phone Number" required />
+          <select required>
+            <option value="">What do you need?</option>
+            <option>Storm Damage</option>
+            <option>Roof Replacement</option>
+            <option>Roof Repair</option>
+            <option>New Construction</option>
+            <option>Inspection</option>
+            <option>Insurance Claim Help</option>
+          </select>
+          <button type="submit">REQUEST INSPECTION →</button>
+          <div id="hero-success" class="form-success">✓ Request received! We'll contact you within 1 business hour.</div>
+        </form>
+        <p class="card-guarantee">🔒 No obligation · 100% free inspections · No pressure</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Roofing Services</h2>
+    </div>
+    <div class="services__grid">
+      <div class="service-card">
+        <div class="service-card__icon">🏗️</div>
+        <div class="service-card__title">Roof Replacement</div>
+        <div class="service-card__desc">Full tear-off and reroof for residential and commercial properties. We install shingle, tile, and metal roofing systems built to last.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">⛈️</div>
+        <div class="service-card__title">Storm Damage Repair</div>
+        <div class="service-card__desc">Emergency tarping, insurance claim assistance, and full storm restoration. We respond fast when Southwest Florida gets hit.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">🔧</div>
+        <div class="service-card__title">Roof Repairs</div>
+        <div class="service-card__desc">Leaks, missing shingles, damaged flashing, and vent issues. We find the problem and fix it right the first time — guaranteed.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">🏢</div>
+        <div class="service-card__title">Commercial Roofing</div>
+        <div class="service-card__desc">Flat roof systems, TPO, modified bitumen, and standing seam metal. We service commercial properties of all sizes across SWFL.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">🏠</div>
+        <div class="service-card__title">New Construction</div>
+        <div class="service-card__desc">Custom homes, additions, and builder partnerships. We work with contractors to deliver roofing that meets code and exceeds expectations.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">🔍</div>
+        <div class="service-card__title">Roof Inspections</div>
+        <div class="service-card__desc">Free inspections, detailed insurance reports, and buyer/seller inspection services. Know exactly what's going on up there.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCY BANNER -->
+  <div class="emergency">
+    <div class="emergency__inner">
+      <div class="emergency__title">Storm Damage? We Respond Fast.</div>
+      <div class="emergency__sub">Emergency tarping and repair services available 24/7 across Fort Myers, Cape Coral, Naples, and all of Southwest Florida.</div>
+      <a href="tel:2395550247" class="emergency__number">(239) 555-0247</a>
+      <a href="tel:2395550247" class="btn btn--white">Call Now — We Answer Fast</a>
+    </div>
+  </div>
+
+  <!-- WHY US -->
+  <section class="why" id="why">
+    <div class="why__grid">
+      <div class="why__img">
+        <div class="why__img-placeholder">
+          <span>🏠</span>
+          Professional roofing photo placeholder
+        </div>
+        <div class="why__stats">
+          <div class="why__stat">
+            <div class="why__stat-num">20+</div>
+            <div class="why__stat-label">Years in<br>Southwest FL</div>
+          </div>
+          <div class="why__stat">
+            <div class="why__stat-num">4,800+</div>
+            <div class="why__stat-label">Roofs<br>completed</div>
+          </div>
+          <div class="why__stat">
+            <div class="why__stat-num">100%</div>
+            <div class="why__stat-label">Licensed<br>& insured</div>
+          </div>
+        </div>
+      </div>
+      <div class="why__content">
+        <span class="section-label">Why Summit</span>
+        <h2>Built on Trust.<br><span>Backed by Warranty.</span></h2>
+        <p>Summit Roofing has been a family-owned business since 2004. We started with one truck and a commitment to doing right by our neighbors — and that hasn't changed. Every job gets our full attention, from the first inspection to the final cleanup.</p>
+        <ul class="why__checks">
+          <li>Licensed, bonded & insured (FL #CCC1234567)</li>
+          <li>Manufacturer-certified installers</li>
+          <li>Written warranty on every job</li>
+          <li>We handle your insurance claim start to finish</li>
+          <li>Clean jobsite guarantee — we leave it better than we found it</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline">Get a Free Estimate →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews">
+    <div class="section-header">
+      <span class="section-label">What Our Customers Say</span>
+      <h2 class="section-title">Real Reviews</h2>
+    </div>
+    <div class="testimonials__grid">
+      <div class="testimonial">
+        <div class="testimonial__stars">★★★★★</div>
+        <div class="testimonial__text">"Hurricane Ian tore up half our roof. Summit had a tarp on within hours and handled our entire insurance claim. New roof was done in two days. These guys are the real deal — professional, fast, and honest about everything."</div>
+        <div class="testimonial__author">Mike & Linda P.</div>
+        <div class="testimonial__location">Fort Myers, FL</div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial__stars">★★★★★</div>
+        <div class="testimonial__text">"Got three quotes for a full reroof. Summit wasn't the cheapest, but they were the most thorough. They showed me exactly what needed to be done and why. Crew was on time, cleaned up perfectly, and the roof looks incredible."</div>
+        <div class="testimonial__author">David K.</div>
+        <div class="testimonial__location">Cape Coral, FL</div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial__stars">★★★★★</div>
+        <div class="testimonial__text">"We use Summit for all our commercial properties. They maintain six buildings for us and have done two full replacements. Always responsive, fair pricing, and they stand behind their work. Can't recommend them enough."</div>
+        <div class="testimonial__author">Patricia M.</div>
+        <div class="testimonial__location">Naples, FL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Contact Us</h2>
+    </div>
+    <div class="contact__grid">
+      <div class="contact__info">
+        <h3>Phone</h3>
+        <a href="tel:2395550247" class="contact__phone">(239) 555-0247</a>
+        <p>Call or text — we pick up.</p>
+
+        <h3>Service Area</h3>
+        <p>Fort Myers · Cape Coral · Naples · Bonita Springs · Estero · Lehigh Acres · Marco Island · and all of Lee & Collier Counties</p>
+
+        <h3>Hours</h3>
+        <p>Monday – Friday: 7:00 AM – 6:00 PM<br>
+        Saturday: 8:00 AM – 2:00 PM<br>
+        <strong style="color:var(--rust);">Emergency Service: 24/7</strong></p>
+
+        <h3>Email</h3>
+        <p><a href="mailto:info@summitroofingfl.com">info@summitroofingfl.com</a></p>
+      </div>
+      <div>
+        <form class="contact-form" onsubmit="handleForm(event, 'contact-success')">
+          <input type="text" placeholder="Your Name" required />
+          <input type="tel" placeholder="Phone Number" required />
+          <input type="email" placeholder="Email Address" />
+          <select required>
+            <option value="">What service do you need?</option>
+            <option>Storm Damage Repair</option>
+            <option>Roof Replacement</option>
+            <option>Roof Repair</option>
+            <option>Commercial Roofing</option>
+            <option>New Construction</option>
+            <option>Roof Inspection</option>
+            <option>Insurance Claim Help</option>
+            <option>Other</option>
+          </select>
+          <textarea placeholder="Tell us about your project or issue..."></textarea>
+          <button type="submit">SEND MESSAGE →</button>
+          <div id="contact-success" class="form-success">✓ Message sent! We'll get back to you within 1 business hour.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer__inner">
+      <div class="footer__logo">▲ Summit Roofing</div>
+      <ul class="footer__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="footer__copy">© 2025 Summit Roofing · Fort Myers, FL · Licensed & Insured · Built by <a href="https://websitesbywillie.com" target="_blank">Websites by Willie</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function handleForm(e, successId) {
+      e.preventDefault();
+      document.getElementById(successId).style.display = 'block';
+      e.target.querySelectorAll('button[type=submit]').forEach(function(b) { b.disabled = true; b.textContent = '✓ Sent!'; });
+    }
+  </script>
+</body>
+</html>
